@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="a6aa2143-ee38-4807-95b8-9bc70833fc20.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search.css">
+    <link rel="js" href="search.js">
+    <title>Search</title>
+</head>
+<body>
+    <header style="background-color: lightblue; font-family: 'Courier New', Courier, monospace;">
+        
+        <table width = "100%">
+            <tr>
+                <td width = "20%">
+                    <img src="WhatsApp Image 2024-09-11 at 21.31.03_9560cae1.jpg" alt="logo" width="100%" height="100%">
+                </td>
+                <td style="color: brown; text-align: center;">
+                    <h1>CollegeCompass</h1>
+                    <h2>Navigating Your Future,  Made Easier.</h2>
+                </td>
+            </tr>
+        </table>
+
+    </header>
+
+    <nav style="font: 1em sans-serif;">
+        <ul class="tab">
+            <li class="item"><a class="nav" href="home.html">Home</a></li>
+            <li  class="item"><a class="nav" href="search.html">Search</a></li>
+            <li class="item"><a class="nav" href="#">myInfo</a></li>
+            <li class="item"><a class="nav" href="about.html">About Us</a></li>
+            <li><a class="logout" href="login2.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="Marks" style="font: 1em sans-serif;">
+
+        <h3 style="padding-left: 3% ;">Enter Marks</h3>
+
+        <form class="MyMarkform" action="markUpload.php" method="post">
+            <fieldset>
+             <legend>My Marks:</legend>
+
+             <table width = "30%" style="float: right;">
+                <br><tr style="background-color: orange; border-radius: 4px;">
+                    <td>Subject</td>
+                    <td>Mark</td>
+                </tr>
+                <tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr>
+                <tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr>
+                <tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr>
+                <tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr>
+                <tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr>
+                <tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr><tr>
+                    <td>i.e Mathematics</td>
+                    <td>48</td>
+                </tr>
+                <tr>
+                    <td>...</td>
+                    <td>...</td>
+                </tr>
+            </table>
+
+                <label for="Language of Learning & Teaching">Language: 
+                    <br><select name="Language" id="Language">
+                        <option value="" disabled selected hidden>Select Your Home Language</option>
+                        <option value="English Home Language">English Home Language</option>
+                        <option value="XHOSA Home Language">IsiXhosa Home Language</option>
+                        <option value="ZULU Home Languageome Language ">IsiZulu Home Language</option>
+                        <option value="Pedi Home Language">IsiPedi Home Language</option>
+                    </select><br>
+                    <br><input type="text" name="Eng-Mark" id="Eng-Mark" placeholder="Mark" size="28"><br>
+
+                    <br><select name="Language" id="Language">
+                        <option value="" disabled selected hidden>Select Your First Additional Language</option>
+                        <option value="ENG First Additional Language ">English First Additional Language</option>
+                        <option value="XHOSA First Additional Language">IsiXhosa First Additional Language</option>
+                    </select><br>
+                    <br><input type="text" name="Lang-Mark" id="Lang-Mark" placeholder="Mark" size="28"><br>
+                </label>
+
+                <br><label for="Mathematics">Mathematics:
+                   <br><select name="Mathematics" id="Mathematics">
+                       <option value="Mathematics">Mathematics</option>
+                       <option value="Mathematics Literacy">Maths Lit</option>
+                   </select><br>
+                   <br><input type="text" name="Math-Mark" id="Math-Mark" placeholder="Mark" size="28"><br>
+                </label>
+                
+                <br><label for="Physical Science">Physical Science:
+                   <br><input type="text" name="PHY-Mark" id="PHY-Mark" placeholder="Mark" size="28"><br>
+                </label>   
+
+                <br><label for="Life Science">Life Science:
+                   <br><input type="text" name="LSC-Mark" id="LSC-Mark" placeholder="Mark" size="28"><br>
+                </label>    
+
+                <br><label for="Geography">Geography:
+                   <br><input type="text" name="GEO-Mark" id="GEO-Mark" placeholder="Mark" size="28"><br>
+                </label>    
+
+                <br><input type="submit" value="Submit" id="markBtn" onclick="markValidation()">
+            </fieldset>
+        </form>
+
+        <script src="search.js"></script>
+
+        <br><a href="#"><button class="button" style="vertical-align:middle"><span>Find</span></button></a>
+
+    </section>
+
+    <section class="Results" style="font: 1em sans-serif;">
+
+        <p>A table/list will be generated via php, of the users possible choices of institutes and courses</p>
+        <p>More to come...</p>
+
+    </section>
+
+    <footer style="background-color: lightblue; font-family: 'Courier New', Courier, monospace;">
+        <hr>
+        <p> &copy; copyright reserved</p> 
+        <p>Author: theGroup &nbsp; 02-Sept-2024</p>
+        <p><a href="mailto:siyahluma619@gmail.com">thegroup@gmail.com</a></p><br>
+    </footer>
+</body>
+</html>

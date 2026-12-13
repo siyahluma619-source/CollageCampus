@@ -1,0 +1,71 @@
+/* theGroup: Practical 2 */
+/* Siyahluma Hopu G21H8394 */
+/* Kwakhanya Shushu G21S1412*/
+/* Nhlanhla Matthews G21M4956 */
+
+/* Header styling */
+header {
+    background-color: lightblue;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Logo styling */
+header img {
+    max-width: 100px; /* Adjust size as needed */
+    height: auto;
+}
+
+/* Login form container styling */
+.container {
+    width: 300px;
+    margin: 100px auto; /* Centers the container */
+    text-align: center;
+}
+
+/* Form styling */
+form {
+    text-align: center; /* Align form elements to the left */
+}
+
+/* Label and input field styling using Flexbox */
+form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Submit button styling */
+input[type="submit"] {
+    background-color: lightblue;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #007bff; /* this presents a darker shade for hover effect */
+}
+
+/* Responsive design using media queries */
+@media only screen and (max-width: 600px) {
+    .container {
+        width: 80%; /* Adjust for smaller screens */
+    }
+}
+
+
+
